@@ -39,7 +39,7 @@ for (const [label, viewport] of [
 	});
 }
 
-test('Experience keeps the next section anchored when a longer role is selected', async ({
+test('Experience keeps its top edge anchored and fills the viewport as shorter roles resize', async ({
 	page,
 }) => {
 	await page.setViewportSize(DESKTOP);
@@ -47,10 +47,6 @@ test('Experience keeps the next section anchored when a longer role is selected'
 
 	const projects = page.locator('#projects');
 	const experience = page.locator('#experience');
-	const projectsBefore = await projects.evaluate(element => {
-		const rect = element.getBoundingClientRect();
-		return { documentY: rect.top + window.scrollY, height: rect.height };
-	});
 	const experienceBefore = await experience.evaluate(element => {
 		const rect = element.getBoundingClientRect();
 		return { documentY: rect.top + window.scrollY, height: rect.height };
@@ -59,6 +55,7 @@ test('Experience keeps the next section anchored when a longer role is selected'
 	const tabs = page.getByRole('tab');
 	await tabs.nth(2).click();
 	await expect(tabs.nth(2)).toHaveAttribute('aria-selected', 'true');
+	await page.waitForTimeout(350);
 
 	const projectsAfter = await projects.evaluate(element => {
 		const rect = element.getBoundingClientRect();
@@ -69,9 +66,12 @@ test('Experience keeps the next section anchored when a longer role is selected'
 		return { documentY: rect.top + window.scrollY, height: rect.height };
 	});
 
-	expect(Math.abs(projectsAfter.documentY - projectsBefore.documentY)).toBeLessThanOrEqual(1);
 	expect(Math.abs(experienceAfter.documentY - experienceBefore.documentY)).toBeLessThanOrEqual(1);
-	expect(Math.abs(experienceAfter.height - experienceBefore.height)).toBeLessThanOrEqual(1);
+	expect(experienceAfter.height).toBeGreaterThanOrEqual(DESKTOP.height - HEADER_HEIGHT);
+	expect(experienceAfter.height).toBeLessThanOrEqual(experienceBefore.height + 1);
+	expect(
+		Math.abs(projectsAfter.documentY - (experienceAfter.documentY + experienceAfter.height))
+	).toBeLessThanOrEqual(1);
 });
 
 test('Mobile remains content-driven and horizontally contained', async ({ page }) => {

@@ -150,7 +150,7 @@ test.describe('Skills page contract', () => {
 
 					const coreStack = page.locator('[data-skills-core-stack]');
 					await expect(coreStack).toBeVisible();
-					await expect(coreStack.locator('.tech-pill')).toHaveCount(8);
+					await expect(coreStack.locator('.tech-pill')).toHaveCount(10);
 
 					const categories = page.locator('[data-skills-category]');
 					await expect(categories).toHaveCount(3);
