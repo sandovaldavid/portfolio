@@ -1,10 +1,11 @@
 import AngularIcon from '@assets/technologies/Angular.astro';
-import AstroIcon from '@assets/technologies/AstroIcon.astro';
-import CSharpIcon from '@assets/technologies/CSharp.astro';
+import AzureServiceBusIcon from '@assets/technologies/AzureServiceBus.astro';
+import DockerIcon from '@assets/technologies/Docker.astro';
 import DotNetIcon from '@assets/technologies/DotNet.astro';
 import GitHubActionsIcon from '@assets/technologies/GitHubActions.astro';
-import PlaywrightIcon from '@assets/technologies/Playwright.astro';
-import PostgreSQLIcon from '@assets/technologies/PostgreSQL.astro';
+import MongoDBIcon from '@assets/technologies/MongoDB.astro';
+import RedisIcon from '@assets/technologies/Redis.astro';
+import SQLServerIcon from '@assets/technologies/SQLServer.astro';
 import TypeScriptIcon from '@assets/technologies/TypeScript.astro';
 import type { Technology } from './types';
 
@@ -16,12 +17,14 @@ export type CoreStackTechnology = Pick<Technology, 'name' | 'icon'>;
  * can evolve independently without duplicating icon/name pairs in widgets.
  */
 export const CORE_STACK = [
-	{ name: '.NET', icon: DotNetIcon },
-	{ name: 'C#', icon: CSharpIcon },
+	{ name: '.NET / C#', icon: DotNetIcon },
 	{ name: 'Angular', icon: AngularIcon },
 	{ name: 'TypeScript', icon: TypeScriptIcon },
-	{ name: 'Astro', icon: AstroIcon },
-	{ name: 'PostgreSQL', icon: PostgreSQLIcon },
-	{ name: 'Playwright', icon: PlaywrightIcon },
+	{ name: 'SQL Server', icon: SQLServerIcon },
+	{ name: 'MongoDB', icon: MongoDBIcon },
+	{ name: 'EF Core', icon: DotNetIcon },
+	{ name: 'Redis', icon: RedisIcon },
+	{ name: 'Azure Service Bus', icon: AzureServiceBusIcon },
+	{ name: 'Docker', icon: DockerIcon },
 	{ name: 'GitHub Actions', icon: GitHubActionsIcon },
 ] as const satisfies readonly CoreStackTechnology[];

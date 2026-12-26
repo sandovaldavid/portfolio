@@ -2,14 +2,15 @@
 experienceId: atena-software-engineer
 locale: en
 company: Atena
-title: Jr. Software Engineer
+title: Software Engineer
 dateLabel: Jan 2026 – Present
 summary: At Atena, I work mainly on .NET backend services and also contribute to an Angular administrative frontend in an existing fintech product.
 achievements:
-    - Build, optimize and support robust .NET services handling transactional business logic and data persistence
-    - Implement and maintain API, authorization, integration and frontend changes across existing product workflows
-    - Coordinate contract changes when backend services and frontend or service consumers need to evolve together
-    - Use tests, compiler feedback and static analysis to identify affected code and validate regression-prone changes
+    - 'Decoupled headless Chromium legal PDF generation and transactional notifications from the synchronous flow using Outbox/Inbox patterns over Azure Service Bus, optimistic concurrency control, and correlation-ID idempotency.'
+    - 'Resolved race conditions in parallel requests using Redis distributed locks with TTL, and redesigned MongoDB projections and SQL commands to isolate debt and rescheduling in multi-company scenarios.'
+    - 'Implemented JWT claim-based multi-company access control in FastEndpoints, closing fail-open flaws and IDOR risks across 10+ endpoints, backed by CI architecture tests (ArchUnitNET + TUnit) for module boundaries, routes, and SignalR isolation.'
+    - 'Led Angular 19 security and technical-debt remediation: fixed a cross-domain Bearer token leak, migrated Excel parsing to Web Workers with magic-byte validation, built a custom ESLint AST rule (removing 14 HTML injection vectors), typed ~700 any usages to enable TypeScript strict mode, and refactored a reconciliation view from ~4,056 to ~797 lines with 35 characterization tests.'
+    - 'Built real-time collections, reconciliation, and reversal flows with SignalR, SQL/Mongo audit CLI tooling, and CI/CD pipeline migration from Azure DevOps to GitHub Actions (Docker, Helm, and ArgoCD), plus upgrading services from .NET 8 to .NET 10 LTS.'
 ---
 
 <ExperienceSection

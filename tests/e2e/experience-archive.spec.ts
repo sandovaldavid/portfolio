@@ -10,17 +10,20 @@ test('English current role renders as a systems-oriented career case study', asy
 	await expect(caseStudy).toBeVisible();
 	await expect(caseStudy).toHaveAttribute('data-experience-presentation', 'systems');
 	await expect(caseStudy.locator('[data-experience-hero] h1')).toHaveText('Atena');
-	await expect(caseStudy.locator('[data-experience-contributions] li')).toHaveCount(4);
+	await expect(caseStudy.locator('[data-experience-contributions] li')).toHaveCount(5);
 	await expect(caseStudy.locator('[data-experience-narrative]')).toContainText(
 		'WORKING ON EXISTING SYSTEMS'
 	);
 	await expect(caseStudy.locator('[data-experience-narrative]')).toContainText('VALIDATION');
 	await expect(caseStudy.locator('[data-experience-section-layout="split"]')).toBeVisible();
-	await expect(caseStudy.locator('[data-experience-focus]')).toContainText(
-		'Entity Framework Core'
-	);
+	await expect(caseStudy.locator('[data-experience-focus]')).toContainText('.NET 10');
+	await expect(caseStudy.locator('[data-experience-focus]')).toContainText('Angular 19');
 	await expect(caseStudy.locator('[data-experience-focus]')).toContainText('SQL Server');
-	await expect(caseStudy.locator('[data-experience-focus]')).toContainText('Unit Testing');
+	await expect(caseStudy.locator('[data-experience-focus]')).toContainText('MongoDB');
+	await expect(caseStudy.locator('[data-experience-focus]')).toContainText('Redis');
+	await expect(caseStudy.locator('[data-experience-focus]')).toContainText('Azure Service Bus');
+	await expect(caseStudy.locator('[data-experience-focus]')).toContainText('EF Core');
+	await expect(caseStudy.locator('[data-experience-focus]')).toContainText('SignalR');
 });
 
 test('Spanish current role renders the localized systems narrative', async ({ page }) => {

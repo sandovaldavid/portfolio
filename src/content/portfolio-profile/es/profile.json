@@ -19,9 +19,9 @@
 		"Debugging entre capas y servicios",
 		"Developer tooling y documentación técnica"
 	],
-	"availabilityStatement": "Disponible para oportunidades remotas de ingeniería de software, incluyendo roles internacionales o relocation; también exploro opciones de posgrado.",
+	"availabilityStatement": "Remoto desde Perú (UTC-5) · Software Engineer (.NET y Angular).",
 	"location": "Perú (UTC-5)",
 	"workMode": "Remoto desde Perú",
 	"researchSummary": "Investigo si las señales históricas de mantenimiento upstream aportan información prospectiva útil para estimar la latencia de remediación de dependencias vulnerables; la definición final del outcome y la familia de modelos siguen en validación.",
-	"currentRoleSummary": "Actualmente trabajo en Atena como Jr. Software Engineer, principalmente en servicios backend con .NET y también en un frontend administrativo con Angular. Mi trabajo incluye cambios de API, autorización, integración entre servicios y frontend, con validación dirigida en comportamientos propensos a regresiones."
+	"currentRoleSummary": "Actualmente trabajo en Atena como Software Engineer, enfocado en servicios backend .NET, arquitectura distribuida, seguridad multi-tenant y un frontend administrativo en Angular 19. Mi trabajo incluye cambios de API, autorización, integración entre servicios y frontend, con pruebas automatizadas y verificaciones de arquitectura para comportamientos propensos a regresiones."
 }

@@ -10,7 +10,7 @@ test.describe('Core Stack brand icon geometry', () => {
 		await page.evaluate(() => document.fonts.ready);
 
 		const iconFrames = page.locator('#technologies .tech-pill-icon-frame');
-		await expect(iconFrames).toHaveCount(8);
+		await expect(iconFrames).toHaveCount(10);
 
 		for (let index = 0; index < (await iconFrames.count()); index += 1) {
 			const frame = iconFrames.nth(index);

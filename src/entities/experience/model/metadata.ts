@@ -1,6 +1,15 @@
 export type ExperienceTechnologyKind = 'technology' | 'architecture' | 'practice' | 'capability';
 export type ExperienceTechnologyIconKey =
-	'dotnet' | 'angular' | 'typescript' | 'java' | 'react' | 'mysql';
+	| 'dotnet'
+	| 'angular'
+	| 'typescript'
+	| 'java'
+	| 'react'
+	| 'mysql'
+	| 'sqlserver'
+	| 'mongodb'
+	| 'redis'
+	| 'azure-service-bus';
 export type ExperiencePresentation = 'systems' | 'product' | 'operations';
 
 export interface ExperienceTechnology {
@@ -11,12 +20,22 @@ export interface ExperienceTechnology {
 
 export const EXPERIENCE_TECHNOLOGIES = {
 	'dotnet-8': { label: '.NET 8', kind: 'technology', iconKey: 'dotnet' },
+	'dotnet-10': { label: '.NET 10', kind: 'technology', iconKey: 'dotnet' },
+	'ef-core': { label: 'EF Core', kind: 'technology', iconKey: 'dotnet' },
 	'entity-framework-core': {
 		label: 'Entity Framework Core',
 		kind: 'technology',
 		iconKey: 'dotnet',
 	},
-	'sql-server': { label: 'SQL Server', kind: 'technology' },
+	'sql-server': { label: 'SQL Server', kind: 'technology', iconKey: 'sqlserver' },
+	mongodb: { label: 'MongoDB', kind: 'technology', iconKey: 'mongodb' },
+	redis: { label: 'Redis', kind: 'technology', iconKey: 'redis' },
+	'azure-service-bus': {
+		label: 'Azure Service Bus',
+		kind: 'technology',
+		iconKey: 'azure-service-bus',
+	},
+	signalr: { label: 'SignalR', kind: 'technology', iconKey: 'dotnet' },
 	'clean-architecture': { label: 'Clean Architecture', kind: 'architecture' },
 	cqrs: { label: 'CQRS', kind: 'architecture' },
 	'angular-19': { label: 'Angular 19', kind: 'technology', iconKey: 'angular' },
@@ -81,15 +100,14 @@ const experienceMetadata = {
 		domain: 'FINTECH',
 		organizationUrl: 'https://atena.la',
 		technologyIds: [
-			'dotnet-8',
-			'entity-framework-core',
+			'dotnet-10',
 			'angular-19',
-			'signals',
-			'typescript',
 			'sql-server',
-			'typed-api-contracts',
-			'unit-testing',
-			'ci-cd',
+			'mongodb',
+			'redis',
+			'azure-service-bus',
+			'ef-core',
+			'signalr',
 		],
 	},
 	'chirasoft-fullstack-developer': {
