@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/sandovaldavid/portfolio/compare/v2.0.2...v2.1.0) (2026-12-26)
+
+
+### Features
+
+* **content:** update profile, stack and roles ([#388](https://github.com/sandovaldavid/portfolio/issues/388)) ([051e425](https://github.com/sandovaldavid/portfolio/commit/051e425585f051012d14108c321c5e81a60bd787))
+
 ## [2.0.2](https://github.com/sandovaldavid/portfolio/compare/v2.0.1...v2.0.2) (2026-12-10)
 
 
