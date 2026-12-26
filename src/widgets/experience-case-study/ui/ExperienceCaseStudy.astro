@@ -64,7 +64,9 @@ const layout = presentationLayout[experience.presentation];
 const contributionItemClass = (index: number) =>
 	experience.presentation === 'product' && index === 0 ? 'md:col-span-2' : undefined;
 const focusItemClass = (kind: ExperienceTechnologyKind) =>
-	experience.presentation === 'product' && kind === 'technology' ? 'md:col-span-2' : undefined;
+	groups.length === 1 || (experience.presentation === 'product' && kind === 'technology')
+		? 'md:col-span-2'
+		: undefined;
 const detailUrl = (item: ExperienceItem) =>
 	getRelativeLocaleUrl(lang, `experience/${item.experienceId}`);
 ---

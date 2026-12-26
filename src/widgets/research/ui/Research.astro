@@ -28,9 +28,14 @@ const modeledSignals = research.featuredSignals;
 	>
 		<div class="flex min-w-0 flex-col gap-5">
 			<div class="flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
-				<p class="text-editorial-label text-channel-accent-primary">
-					{tResearch('institution')} · {tResearch('label')}
-				</p>
+				<div class="flex min-w-0 flex-col gap-1">
+					<p class="text-editorial-label text-channel-accent-primary">
+						{tResearch('institution')}
+					</p>
+					<p class="text-editorial-label text-channel-accent-primary">
+						{tResearch('label')}
+					</p>
+				</div>
 				<Badge variant="info" size="sm">
 					{tCommon('status.inProgress')}
 				</Badge>

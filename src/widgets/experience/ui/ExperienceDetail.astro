@@ -25,14 +25,14 @@ const { experienceId, title, date, description, technologies, company, isCurrent
 const lang = getLanguageFromLocale(Astro.currentLocale);
 const tExperience = createScopedUiTranslator(lang, 'sections.experience');
 const roleUrl = getRelativeLocaleUrl(lang, `experience/${experienceId}`);
-const visibleTechnologies = technologies.slice(0, 4);
-const visibleAchievements = description.slice(0, 4);
+const visibleTechnologies = technologies;
+const visibleAchievements = description;
 const companyContext = domain ? `${company.toUpperCase()} · ${domain}` : company.toUpperCase();
 ---
 
 <div
 	data-experience-detail
-	class="flex h-full min-h-100 w-full min-w-0 flex-col border-2 border-edge-strong bg-channel-surface-default p-5 md:min-h-104 md:p-6 lg:min-h-110 lg:p-8"
+	class="flex h-full w-full min-w-0 flex-col border-2 border-edge-strong bg-channel-surface-default p-5 md:p-6 lg:p-8"
 >
 	<header
 		data-experience-detail-header
@@ -53,7 +53,7 @@ const companyContext = domain ? `${company.toUpperCase()} · ${domain}` : compan
 
 	<ul
 		data-experience-achievements
-		class="mt-6 grid min-w-0 grid-cols-1 content-start gap-x-8 gap-y-5 md:mt-7 lg:grid-cols-2 lg:gap-y-6"
+		class="mt-6 mb-6 grid min-w-0 grid-cols-1 content-start gap-x-8 gap-y-5 md:mt-7 lg:grid-cols-2 lg:gap-y-6"
 	>
 		{visibleAchievements.map((point, index) => {
 			const isLastOdd =
@@ -89,7 +89,7 @@ const companyContext = domain ? `${company.toUpperCase()} · ${domain}` : compan
 
 	<footer
 		data-experience-detail-footer
-		class="mt-auto flex flex-col items-start gap-4 border-t border-edge-subtle pt-5 md:mt-6 md:flex-row md:items-end md:justify-between md:gap-6 lg:pt-6"
+		class="mt-auto flex flex-col items-start gap-4 border-t border-edge-subtle pt-5 md:flex-row md:items-end md:justify-between md:gap-6 lg:pt-6"
 	>
 		{visibleTechnologies.length > 0 && (
 			<ul

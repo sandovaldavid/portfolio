@@ -98,8 +98,9 @@ describe('localized professional experience content', () => {
 			entry => entry.experienceId === 'municipality-piura-software-developer'
 		);
 
+		expect(atena?.title).toBe('Software Engineer');
 		expect(atena?.dateLabel).toBe('Jan 2026 – Present');
-		expect(atena?.achievements).toHaveLength(4);
+		expect(atena?.achievements).toHaveLength(5);
 		expect(atena?.source).toContain('layout="split"');
 		expect(atena?.source).toContain('WORKING ON EXISTING SYSTEMS');
 		expect(atena?.source).toContain('VALIDATION');

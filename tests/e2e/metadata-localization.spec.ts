@@ -113,7 +113,7 @@ test.describe('localized SEO, social, RSS and structured metadata', () => {
 			lang: 'en',
 			title: 'David Sandoval — Software Engineer',
 			description:
-				'David Sandoval is a backend-oriented Software Engineer with hands-on frontend experience, working across product systems, integrations, developer tooling, and software-maintenance research. Based in Peru and open to international opportunities.',
+				'David Sandoval is a backend-oriented Software Engineer with hands-on frontend experience, working across product systems, integrations, developer tooling, and software-maintenance research. Remote from Peru (UTC-5).',
 			ogLocale: 'en_US',
 			alternateOgLocale: 'es_PE',
 			image: '/og/preview-portfolio-home-en-dark.png',
@@ -128,7 +128,7 @@ test.describe('localized SEO, social, RSS and structured metadata', () => {
 			lang: 'es',
 			title: 'David Sandoval — Ingeniero de Software',
 			description:
-				'David Sandoval es Ingeniero de Software orientado a backend, con experiencia práctica en frontend y trabajo en sistemas de producto, integraciones, developer tooling e investigación sobre mantenimiento de software. Desde Perú, abierto a oportunidades internacionales.',
+				'David Sandoval es Ingeniero de Software orientado a backend, con experiencia práctica en frontend y trabajo en sistemas de producto, integraciones, developer tooling e investigación sobre mantenimiento de software. Remoto desde Perú (UTC-5).',
 			ogLocale: 'es_PE',
 			alternateOgLocale: 'en_US',
 			image: '/og/preview-portfolio-home-es-dark.png',

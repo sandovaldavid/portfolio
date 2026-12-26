@@ -1,7 +1,7 @@
 {
 	"sectionTitle": "RESEARCH",
-	"institution": "National University of Piura",
-	"label": "Bachelor thesis",
+	"institution": "National University of Piura · B.S. in Computer Engineering",
+	"label": "Licentiate thesis",
 	"title": "Vulnerable-dependency remediation viability in OSS ecosystems",
 	"summary": "I’m investigating whether upstream maintenance history adds useful prospective signal about how quickly vulnerable dependencies are remediated, beyond vulnerability, remediation and consumer-project context.",
 	"hypothesisLabel": "WORKING QUESTION",

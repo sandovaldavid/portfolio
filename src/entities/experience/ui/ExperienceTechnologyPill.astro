@@ -1,9 +1,13 @@
 ---
 import AngularIcon from '@assets/technologies/Angular.astro';
+import AzureServiceBusIcon from '@assets/technologies/AzureServiceBus.astro';
 import DotNetIcon from '@assets/technologies/DotNet.astro';
 import JavaIcon from '@assets/technologies/Java.astro';
+import MongoDBIcon from '@assets/technologies/MongoDB.astro';
 import MySQLIcon from '@assets/technologies/MySQL.astro';
 import ReactIcon from '@assets/technologies/React.astro';
+import RedisIcon from '@assets/technologies/Redis.astro';
+import SQLServerIcon from '@assets/technologies/SQLServer.astro';
 import TypeScriptIcon from '@assets/technologies/TypeScript.astro';
 import { TechPill } from '@shared/ui';
 import type { ExperienceTechnology } from '../model/metadata';
@@ -21,6 +25,10 @@ const technologyIcons = {
 	java: JavaIcon,
 	react: ReactIcon,
 	mysql: MySQLIcon,
+	sqlserver: SQLServerIcon,
+	mongodb: MongoDBIcon,
+	redis: RedisIcon,
+	'azure-service-bus': AzureServiceBusIcon,
 };
 const Icon = technology.iconKey ? technologyIcons[technology.iconKey] : undefined;
 ---

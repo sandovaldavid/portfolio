@@ -19,9 +19,9 @@
 		"Debugging across system boundaries",
 		"Developer tooling and technical documentation"
 	],
-	"availabilityStatement": "Open to remote software engineering opportunities, including international roles or relocation; I’m also exploring graduate study.",
+	"availabilityStatement": "Remote from Peru (UTC-5) · Software Engineer (.NET & Angular).",
 	"location": "Peru (UTC-5)",
 	"workMode": "Remote from Peru",
 	"researchSummary": "Researching whether upstream maintenance signals add useful prospective information for estimating vulnerable-dependency remediation latency; the final outcome definition and model family remain under validation.",
-	"currentRoleSummary": "I currently work at Atena as a Jr. Software Engineer, mainly on .NET backend services and also on an Angular administrative frontend. My work includes API, authorization, service-integration and frontend changes, with targeted validation for regression-prone behavior."
+	"currentRoleSummary": "I currently work at Atena as a Software Engineer, focusing on .NET backend services, distributed architecture, multi-tenant security, and an Angular 19 administrative frontend. My work includes API, authorization, service-integration, and frontend changes, with automated testing and architecture checks for regression-prone behavior."
 }

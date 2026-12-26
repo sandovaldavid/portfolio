@@ -1,7 +1,7 @@
 {
 	"sectionTitle": "INVESTIGACIÓN",
-	"institution": "Universidad Nacional de Piura",
-	"label": "Tesis de grado",
+	"institution": "Universidad Nacional de Piura · Bachiller en Ingeniería Informática",
+	"label": "Tesis de licenciatura",
 	"title": "Viabilidad de remediación de dependencias vulnerables en ecosistemas OSS",
 	"summary": "Investigo si el historial de mantenimiento upstream aporta información prospectiva útil sobre cuánto tarda una dependencia vulnerable en remediarse, más allá del contexto de vulnerabilidad, remediación y proyecto consumidor.",
 	"hypothesisLabel": "PREGUNTA DE TRABAJO",

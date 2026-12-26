@@ -6,6 +6,13 @@ test.describe('Localized home sections', () => {
 
 		await expect(
 			page.getByText('[ AVAILABLE FOR SOFTWARE ENGINEERING OPPORTUNITIES ]')
+		).toHaveCount(0);
+		await expect(
+			page
+				.locator('#hero')
+				.getByText('Remote from Peru (UTC-5) · Software Engineer (.NET & Angular)', {
+					exact: true,
+				})
 		).toBeVisible();
 		await expect(page.getByText('Professional profile').first()).toBeVisible();
 		await expect(page.getByRole('heading', { name: 'Experience' })).toBeVisible();
@@ -22,6 +29,13 @@ test.describe('Localized home sections', () => {
 
 		await expect(
 			page.getByText('[ DISPONIBLE PARA OPORTUNIDADES EN INGENIERÍA DE SOFTWARE ]')
+		).toHaveCount(0);
+		await expect(
+			page
+				.locator('#hero')
+				.getByText('Remoto desde Perú (UTC-5) · Software Engineer (.NET y Angular)', {
+					exact: true,
+				})
 		).toBeVisible();
 		await expect(page.getByText('Perfil profesional').first()).toBeVisible();
 		await expect(page.getByRole('heading', { name: 'Experiencia' })).toBeVisible();

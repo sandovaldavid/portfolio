@@ -2,14 +2,15 @@
 experienceId: atena-software-engineer
 locale: es
 company: Atena
-title: Jr. Software Engineer
+title: Software Engineer
 dateLabel: Ene 2026 – Presente
 summary: En Atena trabajo principalmente en servicios backend con .NET y también contribuyo a un frontend administrativo en Angular dentro de un producto fintech existente.
 achievements:
-    - Desarrollo, optimizo y doy soporte a servicios .NET encargados de lógica transaccional y persistencia de datos
-    - Implemento y mantengo cambios de API, autorización, integración y frontend en flujos de producto existentes
-    - Coordino cambios de contrato cuando servicios backend y consumidores frontend o de otros servicios necesitan evolucionar en conjunto
-    - Uso pruebas, feedback del compilador y análisis estático para identificar código afectado y validar cambios propensos a regresiones
+    - 'Desacoplé la generación de documentos legales PDF (Chromium headless) y notificaciones transaccionales del flujo síncrono mediante patrones Outbox/Inbox sobre Azure Service Bus, control de concurrencia optimista e idempotencia por identificador de correlación.'
+    - 'Resolví condiciones de carrera en solicitudes paralelas usando bloqueo distribuido en Redis con TTL, y rediseñé proyecciones en MongoDB y comandos SQL para aislar deuda y reprogramaciones en escenarios multi-empresa.'
+    - 'Implementé control de acceso multi-empresa basado en claims JWT en FastEndpoints cerrando fallas fail-open y riesgos IDOR en más de 10 endpoints, respaldado con pruebas de arquitectura en CI (ArchUnitNET + TUnit) para fronteras de módulos, rutas y aislamiento de SignalR.'
+    - 'Lideré la remediación de seguridad y deuda técnica en Angular 19: corregí una fuga cross-domain de token Bearer, migré el parseo de archivos Excel a Web Workers con validación de magic bytes, creé una regla AST personalizada en ESLint (eliminando 14 vectores de inyección HTML), tipé ~700 usos de any hasta activar TypeScript strict y refactoricé una vista de conciliación de ~4,056 a ~797 líneas con 35 pruebas de caracterización.'
+    - 'Desarrollé flujos de recaudación, conciliación y reversiones en tiempo real con SignalR, herramientas CLI de auditoría SQL/Mongo y migración de pipelines CI/CD desde Azure DevOps a GitHub Actions (Docker, Helm y ArgoCD), además del upgrade de servicios de .NET 8 a .NET 10 LTS.'
 ---
 
 <ExperienceSection
