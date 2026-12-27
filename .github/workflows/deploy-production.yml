@@ -3,6 +3,8 @@ name: Deploy Production
 on:
     release:
         types: [published]
+    repository_dispatch:
+        types: [resume-assets-updated]
     workflow_dispatch:
 
 concurrency:
@@ -17,10 +19,33 @@ jobs:
         name: Deploy Production
         runs-on: ubuntu-latest
         steps:
+            - name: Resolve deployment ref
+              id: resolve-ref
+              env:
+                  EVENT_NAME: ${{ github.event_name }}
+                  RELEASE_TAG: ${{ github.event.release.tag_name }}
+                  DISPATCH_SOURCE_REPO: ${{ github.event.client_payload.source_repository }}
+                  DISPATCH_SOURCE_SHA: ${{ github.event.client_payload.source_sha }}
+                  DISPATCH_SOURCE_TAG: ${{ github.event.client_payload.source_tag }}
+                  GH_TOKEN: ${{ github.token }}
+              run: |
+                  set -euo pipefail
+                  if [ "$EVENT_NAME" = "release" ]; then
+                      deploy_ref="$RELEASE_TAG"
+                  elif [ "$EVENT_NAME" = "repository_dispatch" ]; then
+                      echo "Resume assets updated from ${DISPATCH_SOURCE_REPO:-unknown}@${DISPATCH_SOURCE_TAG:-${DISPATCH_SOURCE_SHA:-unknown}}"
+                      deploy_ref=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq '.tagName')
+                  else
+                      deploy_ref="$GITHUB_REF"
+                  fi
+                  test -n "$deploy_ref"
+                  echo "ref=$deploy_ref" >> "$GITHUB_OUTPUT"
+                  echo "Deploying ref: $deploy_ref"
+
             - name: Checkout release tag
               uses: actions/checkout@v7
               with:
-                  ref: ${{ github.event.release.tag_name || github.ref }}
+                  ref: ${{ steps.resolve-ref.outputs.ref }}
 
             - name: Checkout canonical resume assets
               uses: actions/checkout@v7
