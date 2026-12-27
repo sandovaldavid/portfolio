@@ -67,6 +67,8 @@ Release Please runs from pushes to `main`. It opens or updates a reviewed releas
 
 When a release is published (`on: release: types: [published]`), GitHub Actions triggers the `Deploy Production` workflow (`.github/workflows/deploy-production.yml`), which builds the static production output with canonical resume assets and deploys it to Vercel Production (`https://www.sandovaldavid.com` and `https://sandovaldavid.com`).
 
+When `sandovaldavid/resume` publishes updated PDFs to `resume-assets` and sends a `repository_dispatch` event (`types: [resume-assets-updated]`), `Deploy Production` resolves and rebuilds the latest published stable release tag with the refreshed `resume-assets` payload so production resumes stay synchronized without deploying unreleased `main` commits.
+
 Do not hand-edit generated release state or create ad hoc beta tags. A stale, conflicted or non-mergeable release pull request is blocked until refreshed or regenerated against current `main` and validated on its exact head.
 
 ## Rollback

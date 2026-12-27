@@ -65,10 +65,17 @@ describe('single branch main and release-driven delivery policy', () => {
 
 	it('deploys production only on published releases via GitHub Actions', () => {
 		expect(deployProductionWorkflow).toContain('types: [published]');
+		expect(deployProductionWorkflow).toContain('repository_dispatch:');
+		expect(deployProductionWorkflow).toContain('types: [resume-assets-updated]');
+		expect(deployProductionWorkflow).toContain(
+			'gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq \'.tagName\''
+		);
+		expect(deployProductionWorkflow).toContain('ref: ${{ steps.resolve-ref.outputs.ref }}');
 		expect(deployProductionWorkflow).toContain('vercel deploy --prebuilt --prod');
 		expect(deliveryPolicy).toContain(
 			'Production deployment is driven exclusively by GitHub Releases.'
 		);
+		expect(deliveryPolicy).toContain('resume-assets-updated');
 	});
 
 	it('documents the real stable checks and removes obsolete protection guidance', () => {
